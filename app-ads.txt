@@ -1,0 +1,2 @@
+# DRAFT: replace PUBLISHER-ID-TO-BE-FILLED-IN with the digits of the AdMob publisher id before publishing.
+google.com, pub-PUBLISHER-ID-TO-BE-FILLED-IN, DIRECT, f08c47fec0942fa0
