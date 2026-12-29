@@ -1,0 +1,14 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "se.chinchecksoftware.chess",
+      "sha256_cert_fingerprints": [
+        "TO BE FILLED IN: SHA-256 fingerprint of the app signing key, from Play Console",
+        "TO BE FILLED IN: second fingerprint, or delete this line if Play Console shows only one",
+        "TO BE FILLED IN: third fingerprint, or delete this line if Play Console shows fewer"
+      ]
+    }
+  }
+]
