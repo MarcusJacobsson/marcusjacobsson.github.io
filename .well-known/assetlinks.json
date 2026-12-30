@@ -1,0 +1,14 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "se.chinchecksoftware.chess",
+      "sha256_cert_fingerprints": [
+        "BB:CE:A7:5D:66:1D:82:0C:34:02:74:88:04:A5:5D:3E:E5:9F:C0:89:44:0B:DE:04:F2:2D:7E:88:C0:86:38:55",
+        "D5:A5:86:48:6A:67:2B:DB:58:87:FE:C7:50:D0:EA:0A:E4:A9:FE:79:56:A5:61:78:6C:48:98:34:8B:26:42:74",
+        "AC:6B:68:F3:C6:BD:A8:6E:F2:DD:13:C6:B0:0A:0C:2C:74:53:44:78:03:66:29:6A:8A:5D:01:F2:FB:85:50:0B"
+      ]
+    }
+  }
+]
