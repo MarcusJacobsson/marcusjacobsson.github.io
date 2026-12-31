@@ -10,5 +10,17 @@
         "AC:6B:68:F3:C6:BD:A8:6E:F2:DD:13:C6:B0:0A:0C:2C:74:53:44:78:03:66:29:6A:8A:5D:01:F2:FB:85:50:0B"
       ]
     }
+  },
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "se.chinchecksoftware.ludo",
+      "sha256_cert_fingerprints": [
+        "TO BE FILLED IN: SHA-256 fingerprint of the app signing key, from Play Console",
+        "TO BE FILLED IN: second fingerprint, or delete this line if Play Console shows only one",
+        "TO BE FILLED IN: third fingerprint, or delete this line if Play Console shows fewer"
+      ]
+    }
   }
 ]
