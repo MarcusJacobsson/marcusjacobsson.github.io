@@ -34,5 +34,17 @@
         "6D:81:70:85:33:7C:5A:37:42:48:35:ED:1E:0A:40:42:0A:FD:80:28:21:0E:5D:B1:E8:B9:35:70:A4:71:CD:AA"
       ]
     }
+  },
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "se.chinchecksoftware.yatzy",
+      "sha256_cert_fingerprints": [
+        "TO BE FILLED IN: SHA-256 fingerprint of the app signing key, from Play Console",
+        "TO BE FILLED IN: second fingerprint, or delete this line if Play Console shows only one",
+        "TO BE FILLED IN: third fingerprint, or delete this line if Play Console shows fewer"
+      ]
+    }
   }
 ]
