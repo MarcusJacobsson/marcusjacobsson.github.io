@@ -53,9 +53,9 @@
       "namespace": "android_app",
       "package_name": "se.chinchecksoftware.fourinarow",
       "sha256_cert_fingerprints": [
-        "TO BE FILLED IN: SHA-256 fingerprint of the app signing key, from Play Console",
-        "TO BE FILLED IN: second fingerprint, or delete this line if Play Console shows only one",
-        "TO BE FILLED IN: third fingerprint, or delete this line if Play Console shows fewer"
+        "27:8D:1D:4D:45:48:85:E0:3D:DD:87:B2:2A:D7:B4:3F:BE:9B:22:7E:E0:7A:13:1E:21:86:45:C3:D7:C3:C9:A7",
+        "16:5E:CC:90:44:A7:49:92:61:9E:F8:A2:61:AE:75:06:A2:A9:97:21:E6:1F:38:FB:34:44:C1:13:15:57:6C:E3",
+        "42:34:52:EE:36:66:65:63:7A:58:E7:13:B9:71:13:D6:0C:0F:31:15:35:CC:A8:62:CF:39:62:62:34:06:8D:0A"
       ]
     }
   }
