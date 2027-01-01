@@ -22,5 +22,17 @@
         "6B:4A:48:7F:D1:AB:64:64:22:05:BE:04:EE:7E:59:62:93:C9:31:28:10:71:5B:1E:F1:9B:0C:2E:88:8E:D9:FE"
       ]
     }
+  },
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "se.chinchecksoftware.checkers",
+      "sha256_cert_fingerprints": [
+        "6C:3A:73:6D:AC:D1:34:DC:53:35:8B:61:A7:A2:CD:45:5C:0F:0F:12:87:9E:AB:B6:2E:BC:22:5B:E8:3F:A3:AC",
+        "6C:05:58:C5:26:B4:D1:2F:1F:DE:D5:BF:13:BB:E9:2B:87:11:1F:56:BB:44:EA:55:9E:99:98:28:84:2C:8E:6A",
+        "6D:81:70:85:33:7C:5A:37:42:48:35:ED:1E:0A:40:42:0A:FD:80:28:21:0E:5D:B1:E8:B9:35:70:A4:71:CD:AA"
+      ]
+    }
   }
 ]
