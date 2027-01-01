@@ -34,5 +34,17 @@
         "6D:81:70:85:33:7C:5A:37:42:48:35:ED:1E:0A:40:42:0A:FD:80:28:21:0E:5D:B1:E8:B9:35:70:A4:71:CD:AA"
       ]
     }
+  },
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "se.chinchecksoftware.yatzy",
+      "sha256_cert_fingerprints": [
+        "AA:EB:FB:3D:40:EA:AA:E4:ED:FF:CD:54:79:C0:33:B4:8F:98:CA:45:CE:9F:E4:F6:7C:73:85:AB:5E:A3:51:13",
+        "F8:AD:29:F2:BF:94:38:F4:12:AA:59:97:60:81:8D:6A:AE:DC:9F:B7:65:57:6C:A7:F1:72:BC:0C:7C:9D:1C:F7",
+        "D6:4F:94:B9:55:35:79:DD:8E:1F:BF:88:0C:5B:CB:6E:99:32:D7:98:74:F5:FC:82:3B:9C:7A:83:3E:F4:B2:41"
+      ]
+    }
   }
 ]
