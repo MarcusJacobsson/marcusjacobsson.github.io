@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <!-- Nothing from outside this site may load, and the script may contact nothing. -->
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src data:; base-uri 'none'; form-action 'none'">
+  <meta name="referrer" content="no-referrer">
+  <meta name="robots" content="noindex">
+  <title>You're invited to play Four in a row</title>
+  <meta name="description" content="Open this link on an Android phone to join.">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="You're invited to play Four in a row">
+  <meta property="og:description" content="Open this link on an Android phone to join.">
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="/room-link/room-link.css">
+  <script src="/room-link/qr.js" defer></script>
+  <script src="/room-link/room-link.js" defer></script>
+</head>
+<body>
+<!--
+  Another game copies this file to /<game>/room/index.html and changes its name, data-path and
+  data-package. An element with data-show is visible only when every word in it applies.
+-->
+<main data-path="/fourinarow/room/" data-package="se.chinchecksoftware.fourinarow">
+  <noscript>
+    <h1>You're invited to play Four in a row</h1>
+    <p>Four in a row is an Android game. To join, type the Room Code in the app: it is the six characters at the end of this page's address.</p>
+  </noscript>
+
+  <h1 data-show="android code" hidden>You're invited to play Four in a row</h1>
+  <h1 data-show="android no-code" hidden>You're invited to play Four in a row</h1>
+  <h1 data-show="computer code" hidden>Open this on an Android phone</h1>
+  <h1 data-show="computer no-code" hidden>This Room link doesn't work</h1>
+  <h1 data-show="apple" hidden>Four in a row is only available on Android</h1>
+
+  <p data-show="computer code" hidden>You're invited to play Four in a row. Scan the QR code with your phone's camera.</p>
+  <p data-show="apple code" hidden>You're invited to play Four in a row. To join, open this link on an Android phone.</p>
+  <p data-show="no-code" hidden>The Room Code in this link is missing or incomplete. Ask your friend to send the link again.</p>
+  <p data-show="computer no-code" hidden>You need an Android phone to play Four in a row.</p>
+
+  <div class="table" data-show="code" hidden>
+    <div id="qr" data-show="computer" hidden></div>
+    <div>
+      <p class="label">Room Code</p>
+      <p id="code"></p>
+    </div>
+  </div>
+
+  <div class="actions" data-show="android" hidden>
+    <a class="button" id="get-app" href="https://play.google.com/store/apps/details?id=se.chinchecksoftware.fourinarow">Get the app</a>
+    <a class="button quiet" id="open-app" data-show="code" hidden>I already have the app</a>
+  </div>
+  <p class="note" data-show="android code" hidden>After installing, open the app to join the Room. If it doesn't take you there, type the Room Code.</p>
+</main>
+</body>
+</html>
